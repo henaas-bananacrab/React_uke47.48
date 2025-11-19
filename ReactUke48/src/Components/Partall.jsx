@@ -4,11 +4,6 @@ function Partall() {
     const [result, setResult] = useState('');
     const number = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
 
-    const handleInput = (e) => {
-        setNumber(e.target.value);
-        setResult('');
-    };
-
     const checkNumber = () => {
         const num = Math.floor(Math.random() * number.length);
 
